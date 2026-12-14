@@ -2,6 +2,24 @@
 
 Скрипт для Windows, который находит рабочие IP-адреса Spotify, проверяет их и автоматически обновляет файл `hosts`. Помогает обойти блокировки и ускорить доступ к Spotify.
 
+# ⚠️ IMPORTANT NOTICE / ВАЖНОЕ УВЕДОМЛЕНИЕ
+
+**English:**
+Although this project is distributed under the Apache License 2.0, the author explicitly requests the following:
+*   **NO COMMERCIAL SELLING**: You are strictly prohibited from selling this software, its code, or any services based on it.
+*   **ATTRIBUTION IS REQUIRED**: You must give appropriate credit to the original author (**kroniksdwdwd**) and provide a link to this original repository (https://github.com/kroniksdwdwd/zapret-spotify-ipfinder). 
+*   **NO COPYING AS YOUR OWN**: You may not claim this code as your own or create an exact copy of the interface without proper attribution or forking.
+*   You are allowed to modify the code for personal use.
+
+**Русский:**
+Несмотря на то, что проект распространяется под лицензией Apache 2.0, автор настоятельно просит соблюдать следующие правила:
+*   **ЗАПРЕТ НА ПРОДАЖУ**: Строго запрещено продавать данное программное обеспечение, его код или любые услуги на его основе.
+*   **ОБЯЗАТЕЛЬНОЕ УКАЗАНИЕ АВТОРА**: Вы обязаны указать оригинального автора (**kroniksdwdwd**) и предоставить ссылку на этот репозиторий (https://github.com/kroniksdwdwd/zapret-spotify-ipfinder).
+*   **НЕЛЬЗЯ ВЫДАВАТЬ ЗА СВОЁ**: Вы не можете выдавать этот код за свой собственный или делать точную копию интерфейса без указания авторства или без форка (создания ответвления).
+*   Вам разрешено изменять код для личного использования.
+
+---
+
 ## Что делает
 
 - **Собирает IP** из `ips.txt` и из нескольких публичных списков

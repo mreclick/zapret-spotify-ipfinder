@@ -654,7 +654,7 @@ if exist "%VERFILE%" set /p LOCAL_SHA=<"%VERFILE%"
 if defined LOCAL_SHA set "LOCAL_SHA=!LOCAL_SHA: =!"
 if /i "!LOCAL_SHA!"=="!REMOTE_SHA!" exit /b 0
 
-curl.exe -fsSL --max-time 30 -H "User-Agent: SpotifyIPFinder" -o "%UPDTMP%\check_spotify.bat" "https://raw.githubusercontent.com/%REPO%/main/check_spotify.bat" >nul 2>&1
+curl.exe -fsSL --max-time 30 -H "User-Agent: SpotifyIPFinder" -o "%UPDTMP%\check_spotify.bat" "https://raw.githubusercontent.com/%REPO%/!REMOTE_SHA!/check_spotify.bat" >nul 2>&1
 if errorlevel 1 (
     set "UPDATE_ERROR=1"
     exit /b 0
@@ -679,7 +679,7 @@ if errorlevel 1 set "DIFF_BAT=1"
 if "!DIFF_BAT!"=="0" del /q "%UPDTMP%\check_spotify.bat" >nul 2>&1
 
 set "HAVE_NEW_IPS=0"
-curl.exe -fsSL --max-time 30 -H "User-Agent: SpotifyIPFinder" -o "%UPDTMP%\ips.txt" "https://raw.githubusercontent.com/%REPO%/main/ips.txt" >nul 2>&1
+curl.exe -fsSL --max-time 30 -H "User-Agent: SpotifyIPFinder" -o "%UPDTMP%\ips.txt" "https://raw.githubusercontent.com/%REPO%/!REMOTE_SHA!/ips.txt" >nul 2>&1
 if not errorlevel 1 if exist "%UPDTMP%\ips.txt" (
     fc /b "%UPDTMP%\ips.txt" "%DIR%ips.txt" >nul 2>&1
     if errorlevel 1 set "HAVE_NEW_IPS=1"
